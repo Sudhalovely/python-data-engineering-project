@@ -1,0 +1,11 @@
+api:
+  base_url: "https://jsonplaceholder.typicode.com"
+  timeout_seconds: 15
+  max_retries: 3
+  retry_backoff_seconds: 1
+database:
+  path: "output/pipeline.db"
+paths:
+  customers_csv: "data/customers.csv"
+  orders_csv: "data/orders.csv"
+  output_dir: "output"
